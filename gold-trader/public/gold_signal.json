@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-11-27T21:58:02.885104+00:00",
+  "timestamp": "2026-11-30T09:51:49.835309+00:00",
   "data_sources": {
     "price": {
       "GC=F": {
         "name": "黄金期货",
-        "price": 3668.5,
-        "change_pct": 3.75,
-        "volume": 228331,
+        "price": 3683.0,
+        "change_pct": 1.19,
+        "volume": 50940,
         "source": "Yahoo Finance"
       },
       "DX-Y.NYB": {
         "name": "美元指数DXY",
-        "price": 104.01,
-        "change_pct": 0.33,
+        "price": 104.21,
+        "change_pct": 0.2,
         "volume": 0,
         "source": "Yahoo Finance"
       },
@@ -20,9 +20,9 @@
         "name": "黄金ETF",
         "price": 334.4,
         "change_pct": 2.12,
-        "volume": 6545541,
+        "volume": 6707600,
         "source": "Yahoo Finance",
-        "holdings_oz_est": 35712046.0,
+        "holdings_oz_est": 35571448.0,
         "total_assets": 131009642496,
         "etf_flow": "持平"
       },
@@ -30,7 +30,7 @@
         "name": "标普500",
         "price": 728.32,
         "change_pct": 1.62,
-        "volume": 38759705,
+        "volume": 40442200,
         "source": "Yahoo Finance"
       }
     },
@@ -49,23 +49,23 @@
       }
     },
     "technical": {
-      "price": 3668.5,
-      "ma20": 3853.23,
-      "ma50": 4049.78,
-      "ma200": 4415.82,
+      "price": 3682.5,
+      "ma20": 3840.97,
+      "ma50": 4034.35,
+      "ma200": 4409.35,
       "above_ma20": false,
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 30.6,
-      "rsi_divergence": true,
+      "rsi": 28.9,
+      "rsi_divergence": false,
       "macd_cross": false,
       "macd_above_signal": false,
-      "macd_value": -139.21,
-      "atr": 125.46,
-      "bb_upper": 4244.47,
-      "bb_lower": 3462.0,
+      "macd_value": -133.84,
+      "atr": 123.11,
+      "bb_upper": 4241.66,
+      "bb_lower": 3440.28,
       "support": 3425.0,
-      "resistance": 4558.0,
+      "resistance": 4538.0,
       "volume_surge": false
     },
     "cot": {
@@ -81,21 +81,21 @@
     },
     "fed_cut": {
       "prob": null,
-      "implied_rate": 4.145,
+      "implied_rate": 4.38,
       "current_rate": null,
       "source": "数据不可用"
     },
     "vix": {
-      "value": 23.8,
-      "change": -3.0,
+      "value": 23.5,
+      "change": -0.3,
       "risk_level": "中高",
       "risk_desc": "风险温和上升",
       "source": "CBOE VIX（yfinance）",
-      "date": "2026-11-27"
+      "date": "2026-11-30"
     }
   },
   "signal": {
-    "gold_price": 3668.5,
+    "gold_price": 3683.0,
     "scores": [
       {
         "layer": "宏观结构",
@@ -107,14 +107,14 @@
       {
         "layer": "宏观结构",
         "name": "美元指数DXY",
-        "value": "104.0 (DXY)",
+        "value": "104.2 (DXY)",
         "score": -1,
         "weight": 0.13
       },
       {
         "layer": "宏观结构",
         "name": "VIX风险（中高）",
-        "value": "VIX 23.8",
+        "value": "VIX 23.5",
         "score": 2,
         "weight": 0.1
       },
@@ -148,7 +148,7 @@
       }
     ],
     "normalized_score": 1,
-    "tech_score": 1,
+    "tech_score": 0,
     "action": "持仓观望",
     "fed_cut_prob_est": 43,
     "fed_cut_source": "TIPS推算",
@@ -157,15 +157,15 @@
     "vix_risk_off": false,
     "dxy_source": "Yahoo Finance",
     "tech_support": 3425.0,
-    "tech_resistance": 4558.0,
-    "atr": 125.46,
-    "in_support": true,
+    "tech_resistance": 4538.0,
+    "atr": 123.11,
+    "in_support": false,
     "in_deep_support": false,
     "breakout": false,
     "vix": {
-      "value": 23.8,
+      "value": 23.5,
       "risk_level": "中高",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "source": "CBOE VIX（yfinance）"
     },
     "cot": {
@@ -178,12 +178,12 @@
     "tech_details": {
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 30.6,
-      "rsi_divergence": true,
+      "rsi": 28.9,
+      "rsi_divergence": false,
       "macd_cross": false,
       "support": 3425.0,
-      "resistance": 4558.0,
-      "atr": 125.46
+      "resistance": 4538.0,
+      "atr": 123.11
     }
   }
 }
