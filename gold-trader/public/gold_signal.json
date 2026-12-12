@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-11T16:23:34.471607+00:00",
+  "timestamp": "2026-12-12T10:07:07.817936+00:00",
   "data_sources": {
     "price": {
       "GC=F": {
         "name": "黄金期货",
-        "price": 3726.0,
-        "change_pct": -0.53,
-        "volume": 98267,
+        "price": 3743.7,
+        "change_pct": -0.06,
+        "volume": 173549,
         "source": "Yahoo Finance"
       },
       "DX-Y.NYB": {
         "name": "美元指数DXY",
-        "price": 105.45,
-        "change_pct": -0.21,
+        "price": 105.51,
+        "change_pct": -0.15,
         "volume": 0,
         "source": "Yahoo Finance"
       },
       "GLD": {
         "name": "黄金ETF",
-        "price": 340.19,
-        "change_pct": 0.61,
-        "volume": 3580366,
+        "price": 340.79,
+        "change_pct": 0.78,
+        "volume": 7272200,
         "source": "Yahoo Finance",
-        "holdings_oz_est": 32534132.0,
+        "holdings_oz_est": 32380313.0,
         "total_assets": 121222176768,
         "etf_flow": "持平"
       },
       "SPY": {
         "name": "标普500",
-        "price": 709.45,
-        "change_pct": 0.85,
-        "volume": 18883490,
+        "price": 705.29,
+        "change_pct": 0.25,
+        "volume": 61104900,
         "source": "Yahoo Finance"
       }
     },
@@ -49,45 +49,45 @@
       }
     },
     "technical": {
-      "price": 3726.9,
-      "ma20": 3715.93,
-      "ma50": 3939.67,
-      "ma200": 4348.54,
+      "price": 3743.7,
+      "ma20": 3716.77,
+      "ma50": 3940.01,
+      "ma200": 4348.63,
       "above_ma20": true,
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 65.8,
+      "rsi": 67.5,
       "rsi_divergence": true,
       "macd_cross": false,
       "macd_above_signal": true,
-      "macd_value": -53.27,
+      "macd_value": -51.93,
       "atr": 125.43,
-      "bb_upper": 3929.51,
-      "bb_lower": 3502.35,
+      "bb_upper": 3930.66,
+      "bb_lower": 3502.88,
       "support": 3425.0,
       "resistance": 4440.0,
       "volume_surge": false
     },
     "cot": {
       "source": "CFTC（官方）",
-      "report_date": "2026-12-01",
-      "net_long": 92294,
-      "long_positions": 120824,
-      "short_positions": 28530,
-      "open_interest": 349733,
-      "net_long_pct": 26.4,
+      "report_date": "2026-12-08",
+      "net_long": 98851,
+      "long_positions": 124338,
+      "short_positions": 25487,
+      "open_interest": 352525,
+      "net_long_pct": 28.0,
       "sentiment": "多头",
       "update_day": "每周五15:30 ET"
     },
     "fed_cut": {
       "prob": null,
-      "implied_rate": 4.33,
+      "implied_rate": 4.0675,
       "current_rate": null,
       "source": "数据不可用"
     },
     "vix": {
-      "value": 24.0,
-      "change": -2.3,
+      "value": 23.2,
+      "change": -3.0,
       "risk_level": "中高",
       "risk_desc": "风险温和上升",
       "source": "CBOE VIX（yfinance）",
@@ -95,7 +95,7 @@
     }
   },
   "signal": {
-    "gold_price": 3726.0,
+    "gold_price": 3743.7,
     "scores": [
       {
         "layer": "宏观结构",
@@ -114,7 +114,7 @@
       {
         "layer": "宏观结构",
         "name": "VIX风险（中高）",
-        "value": "VIX 24.0",
+        "value": "VIX 23.2",
         "score": 2,
         "weight": 0.1
       },
@@ -141,8 +141,8 @@
       },
       {
         "layer": "情绪博弈",
-        "name": "COT多头情绪（2026-12-01）",
-        "value": "+26.4% 净多（多头）",
+        "name": "COT多头情绪（2026-12-08）",
+        "value": "+28.0% 净多（多头）",
         "score": 1,
         "weight": 0.12
       }
@@ -163,22 +163,22 @@
     "in_deep_support": false,
     "breakout": false,
     "vix": {
-      "value": 24.0,
+      "value": 23.2,
       "risk_level": "中高",
       "date": "2026-12-11",
       "source": "CBOE VIX（yfinance）"
     },
     "cot": {
-      "net_long": 92294,
-      "net_long_pct": 26.4,
+      "net_long": 98851,
+      "net_long_pct": 28.0,
       "sentiment": "多头",
-      "report_date": "2026-12-01",
+      "report_date": "2026-12-08",
       "source": "CFTC（官方）"
     },
     "tech_details": {
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 65.8,
+      "rsi": 67.5,
       "rsi_divergence": true,
       "macd_cross": false,
       "support": 3425.0,
