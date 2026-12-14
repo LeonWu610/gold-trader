@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-12T10:07:07.817936+00:00",
+  "timestamp": "2026-12-14T15:38:41.476361+00:00",
   "data_sources": {
     "price": {
       "GC=F": {
         "name": "黄金期货",
-        "price": 3743.7,
-        "change_pct": -0.06,
-        "volume": 173549,
+        "price": 3695.5,
+        "change_pct": -1.29,
+        "volume": 66011,
         "source": "Yahoo Finance"
       },
       "DX-Y.NYB": {
         "name": "美元指数DXY",
-        "price": 105.51,
-        "change_pct": -0.15,
+        "price": 105.9,
+        "change_pct": 0.37,
         "volume": 0,
         "source": "Yahoo Finance"
       },
       "GLD": {
         "name": "黄金ETF",
-        "price": 340.79,
-        "change_pct": 0.78,
-        "volume": 7272200,
+        "price": 336.98,
+        "change_pct": -1.12,
+        "volume": 2952940,
         "source": "Yahoo Finance",
-        "holdings_oz_est": 32380313.0,
+        "holdings_oz_est": 32802646.0,
         "total_assets": 121222176768,
         "etf_flow": "持平"
       },
       "SPY": {
         "name": "标普500",
-        "price": 705.29,
-        "change_pct": 0.25,
-        "volume": 61104900,
+        "price": 709.34,
+        "change_pct": 0.57,
+        "volume": 8210925,
         "source": "Yahoo Finance"
       }
     },
@@ -49,23 +49,23 @@
       }
     },
     "technical": {
-      "price": 3743.7,
-      "ma20": 3716.77,
-      "ma50": 3940.01,
-      "ma200": 4348.63,
-      "above_ma20": true,
+      "price": 3696.7,
+      "ma20": 3707.29,
+      "ma50": 3930.7,
+      "ma200": 4340.87,
+      "above_ma20": false,
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 67.5,
+      "rsi": 54.0,
       "rsi_divergence": true,
       "macd_cross": false,
       "macd_above_signal": true,
-      "macd_value": -51.93,
-      "atr": 125.43,
-      "bb_upper": 3930.66,
-      "bb_lower": 3502.88,
+      "macd_value": -52.13,
+      "atr": 118.4,
+      "bb_upper": 3905.8,
+      "bb_lower": 3508.78,
       "support": 3425.0,
-      "resistance": 4440.0,
+      "resistance": 4422.0,
       "volume_surge": false
     },
     "cot": {
@@ -81,21 +81,21 @@
     },
     "fed_cut": {
       "prob": null,
-      "implied_rate": 4.0675,
+      "implied_rate": 4.355,
       "current_rate": null,
       "source": "数据不可用"
     },
     "vix": {
-      "value": 23.2,
-      "change": -3.0,
+      "value": 22.3,
+      "change": -0.9,
       "risk_level": "中高",
       "risk_desc": "风险温和上升",
       "source": "CBOE VIX（yfinance）",
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     }
   },
   "signal": {
-    "gold_price": 3743.7,
+    "gold_price": 3695.5,
     "scores": [
       {
         "layer": "宏观结构",
@@ -107,14 +107,14 @@
       {
         "layer": "宏观结构",
         "name": "美元指数DXY",
-        "value": "105.5 (DXY)",
+        "value": "105.9 (DXY)",
         "score": -1,
         "weight": 0.13
       },
       {
         "layer": "宏观结构",
         "name": "VIX风险（中高）",
-        "value": "VIX 23.2",
+        "value": "VIX 22.3",
         "score": 2,
         "weight": 0.1
       },
@@ -148,7 +148,7 @@
       }
     ],
     "normalized_score": 1,
-    "tech_score": 2,
+    "tech_score": 3,
     "action": "持仓观望",
     "fed_cut_prob_est": 43,
     "fed_cut_source": "TIPS推算",
@@ -157,15 +157,15 @@
     "vix_risk_off": false,
     "dxy_source": "Yahoo Finance",
     "tech_support": 3425.0,
-    "tech_resistance": 4440.0,
-    "atr": 125.43,
+    "tech_resistance": 4422.0,
+    "atr": 118.4,
     "in_support": false,
     "in_deep_support": false,
     "breakout": false,
     "vix": {
-      "value": 23.2,
+      "value": 22.3,
       "risk_level": "中高",
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "source": "CBOE VIX（yfinance）"
     },
     "cot": {
@@ -178,12 +178,12 @@
     "tech_details": {
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 67.5,
+      "rsi": 54.0,
       "rsi_divergence": true,
       "macd_cross": false,
       "support": 3425.0,
-      "resistance": 4440.0,
-      "atr": 125.43
+      "resistance": 4422.0,
+      "atr": 118.4
     }
   }
 }
