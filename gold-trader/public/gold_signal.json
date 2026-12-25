@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-24T19:31:30.025846+00:00",
+  "timestamp": "2026-12-25T07:40:11.022010+00:00",
   "data_sources": {
     "price": {
       "GC=F": {
         "name": "黄金期货",
         "price": 3646.7,
         "change_pct": 0.78,
-        "volume": 61849,
+        "volume": 89293,
         "source": "Yahoo Finance"
       },
       "DX-Y.NYB": {
@@ -20,7 +20,7 @@
         "name": "黄金ETF",
         "price": 332.44,
         "change_pct": 0.34,
-        "volume": 2867156,
+        "volume": 2932900,
         "source": "Yahoo Finance",
         "holdings_oz_est": 33241609.0,
         "total_assets": 121222176768,
@@ -30,7 +30,7 @@
         "name": "标普500",
         "price": 740.23,
         "change_pct": 0.79,
-        "volume": 27672854,
+        "volume": 27997500,
         "source": "Yahoo Finance"
       }
     },
@@ -81,7 +81,7 @@
     },
     "fed_cut": {
       "prob": null,
-      "implied_rate": 4.17,
+      "implied_rate": 4.07,
       "current_rate": null,
       "source": "数据不可用"
     },
