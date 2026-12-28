@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-25T19:19:11.770109+00:00",
+  "timestamp": "2026-12-28T08:05:34.785092+00:00",
   "data_sources": {
     "price": {
       "GC=F": {
         "name": "黄金期货",
-        "price": 3646.7,
-        "change_pct": 0.78,
-        "volume": 89293,
+        "price": 3606.0,
+        "change_pct": -1.12,
+        "volume": 32358,
         "source": "Yahoo Finance"
       },
       "DX-Y.NYB": {
         "name": "美元指数DXY",
-        "price": 106.06,
-        "change_pct": -0.29,
+        "price": 106.39,
+        "change_pct": 0.31,
         "volume": 0,
         "source": "Yahoo Finance"
       },
@@ -22,7 +22,7 @@
         "change_pct": 0.34,
         "volume": 2932900,
         "source": "Yahoo Finance",
-        "holdings_oz_est": 33241609.0,
+        "holdings_oz_est": 33616799.0,
         "total_assets": 121222176768,
         "etf_flow": "持平"
       },
@@ -49,21 +49,21 @@
       }
     },
     "technical": {
-      "price": 3646.7,
-      "ma20": 3701.38,
-      "ma50": 3849.84,
-      "ma200": 4280.67,
+      "price": 3606.2,
+      "ma20": 3699.71,
+      "ma50": 3838.56,
+      "ma200": 4273.07,
       "above_ma20": false,
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 37.4,
+      "rsi": 34.6,
       "rsi_divergence": false,
       "macd_cross": false,
       "macd_above_signal": true,
-      "macd_value": -55.37,
-      "atr": 89.77,
-      "bb_upper": 3833.2,
-      "bb_lower": 3569.55,
+      "macd_value": -56.68,
+      "atr": 88.78,
+      "bb_upper": 3835.61,
+      "bb_lower": 3563.8,
       "support": 3425.0,
       "resistance": 4259.0,
       "volume_surge": false
@@ -81,7 +81,7 @@
     },
     "fed_cut": {
       "prob": null,
-      "implied_rate": 4.07,
+      "implied_rate": 4.165,
       "current_rate": null,
       "source": "数据不可用"
     },
@@ -95,7 +95,7 @@
     }
   },
   "signal": {
-    "gold_price": 3646.7,
+    "gold_price": 3606.0,
     "scores": [
       {
         "layer": "宏观结构",
@@ -107,7 +107,7 @@
       {
         "layer": "宏观结构",
         "name": "美元指数DXY",
-        "value": "106.1 (DXY)",
+        "value": "106.4 (DXY)",
         "score": -3,
         "weight": 0.13
       },
@@ -148,7 +148,7 @@
       }
     ],
     "normalized_score": -9,
-    "tech_score": 2,
+    "tech_score": 1,
     "action": "观望空仓",
     "fed_cut_prob_est": 43,
     "fed_cut_source": "TIPS推算",
@@ -158,7 +158,7 @@
     "dxy_source": "Yahoo Finance",
     "tech_support": 3425.0,
     "tech_resistance": 4259.0,
-    "atr": 89.77,
+    "atr": 88.78,
     "in_support": false,
     "in_deep_support": false,
     "breakout": false,
@@ -178,12 +178,12 @@
     "tech_details": {
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 37.4,
+      "rsi": 34.6,
       "rsi_divergence": false,
       "macd_cross": false,
       "support": 3425.0,
       "resistance": 4259.0,
-      "atr": 89.77
+      "atr": 88.78
     }
   }
 }
