@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-28T08:05:34.785092+00:00",
+  "timestamp": "2026-12-28T23:21:59.896500+00:00",
   "data_sources": {
     "price": {
       "GC=F": {
         "name": "黄金期货",
-        "price": 3606.0,
-        "change_pct": -1.12,
-        "volume": 32358,
+        "price": 3607.8,
+        "change_pct": -1.07,
+        "volume": 404,
         "source": "Yahoo Finance"
       },
       "DX-Y.NYB": {
         "name": "美元指数DXY",
-        "price": 106.39,
-        "change_pct": 0.31,
+        "price": 106.42,
+        "change_pct": 0.34,
         "volume": 0,
         "source": "Yahoo Finance"
       },
       "GLD": {
         "name": "黄金ETF",
-        "price": 332.44,
-        "change_pct": 0.34,
-        "volume": 2932900,
+        "price": 329.02,
+        "change_pct": -1.03,
+        "volume": 5816023,
         "source": "Yahoo Finance",
-        "holdings_oz_est": 33616799.0,
+        "holdings_oz_est": 33600027.0,
         "total_assets": 121222176768,
         "etf_flow": "持平"
       },
       "SPY": {
         "name": "标普500",
-        "price": 740.23,
-        "change_pct": 0.79,
-        "volume": 27997500,
+        "price": 738.58,
+        "change_pct": -0.22,
+        "volume": 37379774,
         "source": "Yahoo Finance"
       }
     },
@@ -49,21 +49,21 @@
       }
     },
     "technical": {
-      "price": 3606.2,
-      "ma20": 3699.71,
-      "ma50": 3838.56,
-      "ma200": 4273.07,
+      "price": 3608.1,
+      "ma20": 3699.8,
+      "ma50": 3838.6,
+      "ma200": 4273.08,
       "above_ma20": false,
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 34.6,
+      "rsi": 34.7,
       "rsi_divergence": false,
       "macd_cross": false,
       "macd_above_signal": true,
-      "macd_value": -56.68,
-      "atr": 88.78,
-      "bb_upper": 3835.61,
-      "bb_lower": 3563.8,
+      "macd_value": -56.53,
+      "atr": 87.27,
+      "bb_upper": 3835.43,
+      "bb_lower": 3564.17,
       "support": 3425.0,
       "resistance": 4259.0,
       "volume_surge": false
@@ -81,21 +81,21 @@
     },
     "fed_cut": {
       "prob": null,
-      "implied_rate": 4.165,
+      "implied_rate": 4.35,
       "current_rate": null,
       "source": "数据不可用"
     },
     "vix": {
-      "value": 14.8,
-      "change": -0.9,
-      "risk_level": "低",
-      "risk_desc": "风险偏好良好",
+      "value": 15.4,
+      "change": 0.6,
+      "risk_level": "中性",
+      "risk_desc": "市场情绪平稳",
       "source": "CBOE VIX（yfinance）",
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     }
   },
   "signal": {
-    "gold_price": 3606.0,
+    "gold_price": 3607.8,
     "scores": [
       {
         "layer": "宏观结构",
@@ -113,9 +113,9 @@
       },
       {
         "layer": "宏观结构",
-        "name": "VIX风险（低）",
-        "value": "VIX 14.8",
-        "score": -1,
+        "name": "VIX风险（中性）",
+        "value": "VIX 15.4",
+        "score": 0,
         "weight": 0.1
       },
       {
@@ -147,7 +147,7 @@
         "weight": 0.12
       }
     ],
-    "normalized_score": -9,
+    "normalized_score": -7,
     "tech_score": 1,
     "action": "观望空仓",
     "fed_cut_prob_est": 43,
@@ -158,14 +158,14 @@
     "dxy_source": "Yahoo Finance",
     "tech_support": 3425.0,
     "tech_resistance": 4259.0,
-    "atr": 88.78,
+    "atr": 87.27,
     "in_support": false,
     "in_deep_support": false,
     "breakout": false,
     "vix": {
-      "value": 14.8,
-      "risk_level": "低",
-      "date": "2026-12-24",
+      "value": 15.4,
+      "risk_level": "中性",
+      "date": "2026-12-28",
       "source": "CBOE VIX（yfinance）"
     },
     "cot": {
@@ -178,12 +178,12 @@
     "tech_details": {
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 34.6,
+      "rsi": 34.7,
       "rsi_divergence": false,
       "macd_cross": false,
       "support": 3425.0,
       "resistance": 4259.0,
-      "atr": 88.78
+      "atr": 87.27
     }
   }
 }
