@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-31T20:32:03.301601+00:00",
+  "timestamp": "2027-01-01T08:17:06.885118+00:00",
   "data_sources": {
     "price": {
       "GC=F": {
         "name": "黄金期货",
-        "price": 3587.8,
-        "change_pct": 1.53,
-        "volume": 0,
+        "price": 3596.7,
+        "change_pct": 1.79,
+        "volume": 105471,
         "source": "Yahoo Finance"
       },
       "DX-Y.NYB": {
         "name": "美元指数DXY",
-        "price": 107.47,
-        "change_pct": 0.44,
+        "price": 107.44,
+        "change_pct": 0.41,
         "volume": 0,
         "source": "Yahoo Finance"
       },
       "GLD": {
         "name": "黄金ETF",
-        "price": 327.46,
-        "change_pct": 1.62,
-        "volume": 4919019,
+        "price": 326.88,
+        "change_pct": 1.44,
+        "volume": 6405500,
         "source": "Yahoo Finance",
-        "holdings_oz_est": 33787328.0,
+        "holdings_oz_est": 33703722.0,
         "total_assets": 121222176768,
-        "etf_flow": "持平"
+        "etf_flow": "流出"
       },
       "SPY": {
         "name": "标普500",
-        "price": 723.07,
-        "change_pct": -0.9,
-        "volume": 31883363,
+        "price": 723.41,
+        "change_pct": -0.85,
+        "volume": 65456400,
         "source": "Yahoo Finance"
       }
     },
@@ -49,22 +49,22 @@
       }
     },
     "technical": {
-      "price": 3587.8,
-      "ma20": 3685.18,
-      "ma50": 3802.53,
-      "ma200": 4251.12,
+      "price": 3596.7,
+      "ma20": 3685.63,
+      "ma50": 3802.71,
+      "ma200": 4251.16,
       "above_ma20": false,
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 37.5,
+      "rsi": 38.4,
       "rsi_divergence": false,
       "macd_cross": false,
       "macd_above_signal": false,
-      "macd_value": -63.8,
-      "atr": 326.64,
-      "bb_upper": 3854.28,
-      "bb_lower": 3516.08,
-      "support": 0.0,
+      "macd_value": -63.09,
+      "atr": 80.43,
+      "bb_upper": 3853.69,
+      "bb_lower": 3517.56,
+      "support": 3425.0,
       "resistance": 4242.0,
       "volume_surge": false
     },
@@ -86,8 +86,8 @@
       "source": "数据不可用"
     },
     "vix": {
-      "value": 18.0,
-      "change": 1.2,
+      "value": 17.7,
+      "change": 0.9,
       "risk_level": "中性",
       "risk_desc": "市场情绪平稳",
       "source": "CBOE VIX（yfinance）",
@@ -95,7 +95,7 @@
     }
   },
   "signal": {
-    "gold_price": 3587.8,
+    "gold_price": 3596.7,
     "scores": [
       {
         "layer": "宏观结构",
@@ -107,14 +107,14 @@
       {
         "layer": "宏观结构",
         "name": "美元指数DXY",
-        "value": "107.5 (DXY)",
+        "value": "107.4 (DXY)",
         "score": -3,
         "weight": 0.13
       },
       {
         "layer": "宏观结构",
         "name": "VIX风险（中性）",
-        "value": "VIX 18.0",
+        "value": "VIX 17.7",
         "score": 0,
         "weight": 0.1
       },
@@ -135,8 +135,8 @@
       {
         "layer": "情绪博弈",
         "name": "ETF资金流向",
-        "value": "持平",
-        "score": 0,
+        "value": "流出",
+        "score": -2,
         "weight": 0.12
       },
       {
@@ -147,23 +147,23 @@
         "weight": 0.12
       }
     ],
-    "normalized_score": -7,
+    "normalized_score": -11,
     "tech_score": 1,
     "action": "观望空仓",
     "fed_cut_prob_est": 43,
     "fed_cut_source": "TIPS推算",
-    "etf_flow": "持平",
+    "etf_flow": "流出",
     "etf_data_valid": true,
     "vix_risk_off": false,
     "dxy_source": "Yahoo Finance",
-    "tech_support": 0.0,
+    "tech_support": 3425.0,
     "tech_resistance": 4242.0,
-    "atr": 326.64,
+    "atr": 80.43,
     "in_support": false,
     "in_deep_support": false,
     "breakout": false,
     "vix": {
-      "value": 18.0,
+      "value": 17.7,
       "risk_level": "中性",
       "date": "2026-12-31",
       "source": "CBOE VIX（yfinance）"
@@ -178,12 +178,12 @@
     "tech_details": {
       "above_ma50": false,
       "above_ma200": false,
-      "rsi": 37.5,
+      "rsi": 38.4,
       "rsi_divergence": false,
       "macd_cross": false,
-      "support": 0.0,
+      "support": 3425.0,
       "resistance": 4242.0,
-      "atr": 326.64
+      "atr": 80.43
     }
   }
 }
